@@ -1,0 +1,39 @@
+.red{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    margin: 10px auto;
+}
+.yellow{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    margin: 10px auto;
+   
+}
+.green{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    border-radius: 50%;
+    margin: 10px auto;
+
+}.big{
+    width: 300px;
+    background-color: black;
+   padding: 20px;
+    margin: 10px auto;
+}
+h1{
+    width: fit-content;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px auto;
+}
+body{
+    background-color: greenyellow;
+}
